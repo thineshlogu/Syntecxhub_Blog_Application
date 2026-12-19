@@ -1,0 +1,16 @@
+﻿# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Build files
+dist/
+**/dist/
+
+# Uploaded images
+server/uploads/*

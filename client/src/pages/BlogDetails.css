@@ -1,0 +1,272 @@
+/* Blog Details Container */
+.blog-details-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Navigation */
+.details-navigation {
+    margin-bottom: 20px;
+}
+
+.back-link {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Blog Details Card */
+.blog-details-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 35px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.details-header {
+    margin-bottom: 25px;
+}
+
+.details-category {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.details-title {
+    font-size: 36px;
+    color: #1e293b;
+    margin: 18px 0;
+}
+
+.details-meta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.meta-divider {
+    color: #cbd5e1;
+}
+
+/* Blog Image */
+.details-image-wrapper {
+    margin: 25px 0;
+}
+
+.blog-details-image {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Blog Content */
+.blog-details-content {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #334155;
+    margin-top: 25px;
+    overflow-wrap: anywhere;
+}
+
+.blog-details-content img {
+    max-width: 100%;
+}
+
+/* Footer */
+.details-footer {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.back-to-home-btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-to-home-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Comments Section */
+.comments-section {
+    margin-top: 35px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.comments-section h2 {
+    color: #1e293b;
+    font-size: 25px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 15px;
+}
+
+/* Add Comment */
+.add-comment-box {
+    background: #f8fafc;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.add-comment-box h3 {
+    color: #334155;
+    margin-bottom: 15px;
+}
+
+.comment-input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.comment-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.comment-submit-btn {
+    margin-top: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.comment-submit-btn:hover {
+    background: #1d4ed8;
+}
+
+.comment-submit-btn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.comment-message {
+    margin-top: 12px;
+    color: #15803d;
+    font-weight: 600;
+}
+
+/* Comments List */
+.comments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.comment-card {
+    background: #f8fafc;
+    padding: 18px;
+    border-radius: 9px;
+    border-left: 4px solid #2563eb;
+}
+
+.comment-card h4 {
+    color: #1e293b;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.comment-date {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.comment-text {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.no-comments {
+    text-align: center;
+    color: #64748b;
+    padding: 25px;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+/* Delete Comment Button */
+.delete-comment-btn {
+    margin-top: 15px;
+    background: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-comment-btn:hover {
+    background: #dc2626;
+    color: white;
+}
+
+/* Loading and Error */
+.blog-status {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .blog-details-container {
+        padding: 12px;
+    }
+
+    .blog-details-card,
+    .comments-section {
+        padding: 20px;
+    }
+
+    .details-title {
+        font-size: 27px;
+    }
+
+    .details-meta {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .meta-divider {
+        display: none;
+    }
+}
