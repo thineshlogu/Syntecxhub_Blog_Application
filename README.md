@@ -100,3 +100,32 @@ Developed as part of the Syntecxhub Web Development Internship Program.
 ---
 
 ⭐ Thank you for visiting my project!
+## 📸 Application Screenshots
+
+### 1. Blog Application
+
+![Blog Application](images/Screenshot%202026-12-19%20030751.jpg)
+
+### 2. Login Page
+
+![Login Page](images/Screenshot%202026-12-19%20030833.jpg)
+
+### 3. Register Page
+
+![Register Page](images/Screenshot%202026-12-19%20030910.jpg)
+
+### 4. Create Blog Page
+
+![Create Blog](images/Screenshot%202026-12-19%20031909.jpg)
+
+### 5. Blog Management
+
+![Blog Management](images/Screenshot%202026-12-19%20031945.jpg)
+
+### 6. Blog Interface
+
+![Blog Interface](images/Screenshot%202026-12-19%20032138.jpg)
+
+### 7. Application Interface
+
+![Application Interface](images/Screenshot%202026-12-19%20032156.jpg)
